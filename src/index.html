@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Title</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="timeline-container">
+      <div class="timeline">
+    </div>
+    <div class="page">
+    </div>
+  </div>
+  </div>
+  <div class="input-container">
+    <input type="text" name="text" id="text">
+    <div class="button-container">
+      <button class="button microphone">🎤</button>
+      <button class="button camera">📸</button>
+    </div>
+  </div>
+  </div>
+
+  <div class="error-modal hidden">
+    <form class="modal">
+      <h1 class="title-modal">Что-то пошло не так...</h1>
+      <p class="title-text">К сожалению, нам не удалось определить ваше метоположение. Пожалуйста, дайте разрешение на
+        использование геолокации, либо введите координаты вручную.</p>
+      <p class="title-text">Ширина и долгота через запятую:</p>
+      <input type="text" name="modal" id="modal-input">
+      <div class="modal-button-container">
+        <button class="modal-button" id="cancel" type="reset">Отмена</button>
+        <button class="modal-button" id="confirm" type="submit">ОК</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+
+</html>
